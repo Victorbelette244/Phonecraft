@@ -1,7 +1,25 @@
-# PhoneCraft
+# Phonecraft
 
-NeoForge 1.21.1 mod. `./gradlew build` makes the jar in `build/libs`. `./gradlew runGameTestServer` runs the tests.
+Meet Phonecraft: a minecraft mod that adds phones and other devices into your world
 
-The light of flashlights is in `client/light` and `shaders/core/flashlight_*`: it is added to the finished picture, so it does not depend on what draws the world.
+### Devices in the mod:
+- Phone (customisable cases and theme)
+- Tablet (BIGGER PHONE)
+- Screens (phone screen placable on walls)
+- Laptop (Portable computer with a windows-style interface)
+- Camera (with movement allerts)
 
-`python3 tools/make_art.py` redraws the textures and font sheet (needs Pillow; run it from this folder).
+### there are a lot of features but the main ones are :
+- app store where you can publish apps
+- 3D multiplayer games 
+- Phone and facetime calls
+- Messages
+- Camera
+- Notes
+- Instagram style social media
+- Real working browser(thanks to MCEF (optional))
+- Little configurable display when in offhand
+- Flashlight (Shadows!!!)
+- AI app vibecoding agent (direcly in the mod!)
+# 
+Some of the apps in the app store are ai generated
