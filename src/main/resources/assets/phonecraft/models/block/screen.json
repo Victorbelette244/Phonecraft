@@ -1,0 +1,47 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "glass": "phonecraft:block/screen_glass",
+    "body": "phonecraft:block/screen_body",
+    "particle": "phonecraft:block/screen_body"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        13
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#glass"
+        },
+        "south": {
+          "texture": "#body",
+          "cullface": "south"
+        },
+        "east": {
+          "texture": "#body",
+          "cullface": "east"
+        },
+        "west": {
+          "texture": "#body",
+          "cullface": "west"
+        },
+        "up": {
+          "texture": "#body",
+          "cullface": "up"
+        },
+        "down": {
+          "texture": "#body",
+          "cullface": "down"
+        }
+      }
+    }
+  ]
+}

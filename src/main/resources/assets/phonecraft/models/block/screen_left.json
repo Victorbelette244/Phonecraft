@@ -1,0 +1,38 @@
+{
+  "textures": {
+    "glass": "phonecraft:block/screen_glass",
+    "body": "phonecraft:block/screen_body",
+    "particle": "phonecraft:block/screen_body"
+  },
+  "elements": [
+    {
+      "from": [
+        15,
+        0,
+        12
+      ],
+      "to": [
+        16,
+        16,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#body"
+        },
+        "east": {
+          "texture": "#body"
+        },
+        "west": {
+          "texture": "#body"
+        },
+        "up": {
+          "texture": "#body"
+        },
+        "down": {
+          "texture": "#body"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=up": {
+      "model": "phonecraft:block/security_camera"
+    },
+    "facing=down": {
+      "model": "phonecraft:block/security_camera",
+      "x": 180
+    },
+    "facing=north": {
+      "model": "phonecraft:block/security_camera",
+      "x": 90
+    },
+    "facing=east": {
+      "model": "phonecraft:block/security_camera",
+      "x": 90,
+      "y": 90
+    },
+    "facing=south": {
+      "model": "phonecraft:block/security_camera",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west": {
+      "model": "phonecraft:block/security_camera",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

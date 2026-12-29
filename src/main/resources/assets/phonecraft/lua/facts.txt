@@ -1,0 +1,60 @@
+diamond, diamonds, diamant, diamants | Diamond ore: from height 16 down to -64, the deeper the more, best at -59. Needs an iron pickaxe or better.
+iron, iron ore, fer | Iron ore: most at height 15, and even more high up in mountains. Needs a stone pickaxe or better.
+gold, gold ore | Gold ore: most at height -16, and a lot in badlands. Needs an iron pickaxe or better.
+copper, copper ore, cuivre | Copper ore: most at height 48. Needs a stone pickaxe or better.
+coal, coal ore, charbon | Coal ore: most at height 96 and higher up in mountains. Any pickaxe works.
+redstone, redstone ore | Redstone ore: below height 15, best at -59. Needs an iron pickaxe or better.
+lapis, lapis lazuli | Lapis ore: most at height 0. Needs a stone pickaxe or better.
+emerald, emeralds, emeraude, emeraudes | Emerald ore: only in mountains, the higher the more. Needs an iron pickaxe. Villagers also pay emeralds.
+netherite, ancient debris, debris | Netherite: mine ancient debris in the Nether at height 15 with a diamond pickaxe, smelt it to netherite scrap, craft 4 scrap and 4 gold ingots to an ingot. Upgrade diamond gear at a smithing table with a Netherite Upgrade template from a bastion.
+amethyst, geode | Amethyst grows in geodes underground, between heights -58 and 30.
+obsidian, obsidienne | Obsidian: pour water on still lava. Needs a diamond pickaxe or better.
+nether portal, nether, portail | Nether portal: a frame of obsidian 4 wide and 5 high, lit with flint and steel. 10 blocks are enough without the corners.
+stronghold, end portal, the end, eye of ender, eyes of ender | The End: throw eyes of ender and follow them to a stronghold, then fill its 12 portal frames with eyes. An eye is an ender pearl and blaze powder.
+ender dragon, enderdragon, dragon | Ender dragon: first destroy the end crystals on the towers with a bow, then hit its head when it lands in the middle. Bring good armor, food and blocks.
+wither | The wither: place 4 soul sand in a T and 3 wither skeleton skulls on top. It explodes at once, so fight it underground. It drops a nether star.
+warden | The warden lives in the deep dark. Do not fight it: sneak, stay on wool, and keep away from sculk shriekers.
+creeper, creepers | Creepers explode when they are close to you, run from cats, and drop gunpowder. Back off, or hold up a shield.
+enderman, endermen, ender pearl, ender pearls | Endermen attack when you look at their face, are hurt by water, and drop ender pearls.
+blaze, blazes, blaze rod, blaze rods | Blazes live in Nether fortresses and drop blaze rods.
+village, villages | Villages are in plains, savannas, deserts, taigas and snowy plains. An operator can type /locate structure #minecraft:village
+villager, villagers, villageois | Villagers get a job from a block such as a lectern or a composter. They have children when there are free beds and they have food: 3 bread or 12 carrots each.
+zombie villager | Cure a zombie villager with a splash potion of weakness and then a golden apple.
+wolf, wolves, dog, dogs, loup, loups, chien | Wolf: tame it with bones. Meat heals it and makes two of them breed.
+cat, cats, chat, chats | Cat: tame it with raw cod or salmon while you stand still. Cats keep creepers and phantoms away.
+horse, horses, cheval, chevaux | Horse: get on it again and again with an empty hand until it is tame. It needs a saddle. It breeds with golden carrots or golden apples.
+saddle, selle | A saddle cannot be crafted. Look in chests of dungeons and villages, fish for it, or buy it from a leatherworker.
+name tag, name tags | A name tag cannot be crafted. Look in chests, fish for it, or buy it from a librarian. Name it on an anvil.
+parrot, parrots | Parrot: tame it with seeds. It lives in jungles. Never feed it a cookie.
+fox, foxes | Foxes breed with sweet berries, and only the baby trusts you.
+axolotl, axolotls | Axolotls live in lush caves. They breed with buckets of tropical fish.
+cow, cows, sheep, goat, goats, vache, mouton | Cows, sheep and goats follow and breed with wheat.
+pig, pigs, cochon, cochons | Pigs follow and breed with carrots, potatoes and beetroots.
+chicken, chickens, poule, poules | Chickens follow and breed with seeds.
+bee, bees, honey | Bees breed with flowers. Put a campfire under the hive before you take honey with a bottle or honeycomb with shears.
+armadillo, wolf armor | Armadillos live in savannas, breed with spider eyes, and drop scutes, which make wolf armor.
+elytra, elytres | Elytra: found in the ships of End cities. Fly with firework rockets, and repair it with phantom membranes.
+shulker, shulker box, shulker boxes | Shulkers live in End cities and drop shells. Two shells and a chest make a shulker box, which keeps its contents.
+totem, totem of undying | A totem of undying is dropped by evokers, in woodland mansions and in raids.
+trident | A trident is only dropped by drowned who hold one.
+mace, heavy core | The heavy core for a mace is found in ominous vaults of trial chambers. The higher you fall with a mace, the harder it hits.
+trial chamber, trial chambers | Trial chambers are deep underground. Buy a map to one from a cartographer.
+enchant, enchanting, enchantment, enchantments, enchanting table, bookshelves | Enchanting: 15 bookshelves around the table, with one block of air between, give level 30 enchantments. Each costs lapis lazuli.
+mending | Mending does not come from the enchanting table. Buy the book from a librarian, or find it in chests or by fishing.
+potion, potions, brewing, nether wart | Potions: blaze powder is the fuel of the brewing stand. Brew nether wart into water bottles first, then the ingredient for the effect. Nether wart grows in Nether fortresses.
+iron golem, golem | Iron golem: 4 iron blocks in a T and a carved pumpkin on top.
+beacon | A beacon needs a pyramid below it of iron, gold, diamond, emerald or netherite blocks: 9 blocks for one level, 164 for all four.
+farm, wheat, crops, farmland | Crops need farmland with water at most 4 blocks away, and light. Bone meal makes them grow faster.
+phantom, phantoms | Phantoms come at night when you have not slept for three days.
+slime, slimes | Slimes live in swamps at night, most at full moon, and in some chunks below height 40.
+sponge, sponges | Sponges are in ocean monuments, and elder guardians drop a wet one.
+raid, raids | A raid starts when you enter a village after drinking an ominous bottle. Captains of pillagers drop the bottle.
+bed, beds, sleep, respawn | Sleep in a bed at night to skip it and to set your respawn point. In the Nether and the End, beds explode.
+monsters, mobs, spawn, spawning | Monsters appear in the dark at light level 0, so torches keep them away.
+coordinates, coords, height | F3 shows your coordinates. The middle number is your height.
+security camera, security cameras | The phone's cameras: sneak and right-click a security camera to copy its ID, and type that in the Cameras app from the Store. The bell on a camera's picture sends you a photo when a player walks by.
+minemazon, sell items, buy items, market | The phone's market: the Minemazon app from the Store lets players sell items for diamonds, which are paid from their Bank account.
+music, song, songs, music app, musique | The phone's Music app plays all music discs, and your own MP3, OGG and WAV files: My music, then Add music. On a TV, everyone nearby hears it.
+tv, screen, screens | Screen blocks side by side join into a TV. Right-click it to tap, sneak and right-click to open it.
+phone, tablet, telephone | Hold the phone in the offhand and press O to open it. Sneak and use a tablet on a wall to hang it up.
+chess, draughts, checkers, versus, gem drop | Chess, draughts and Gem Drop against another player: get the Versus app from the Store and invite their phone number.

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "phonecraft:tablet",
+          "functions": [
+            {
+              "function": "minecraft:copy_components",
+              "source": "block_entity",
+              "include": [
+                "phonecraft:number",
+                "phonecraft:settings"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

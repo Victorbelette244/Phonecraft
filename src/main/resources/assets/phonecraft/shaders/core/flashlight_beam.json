@@ -1,0 +1,16 @@
+{
+  "vertex": "phonecraft:flashlight_screen",
+  "fragment": "phonecraft:flashlight_beam",
+  "samplers": [ { "name": "SceneColor" }, { "name": "SceneDepth" }, { "name": "SurfaceColor" }, { "name": "SurfaceDepth" }, { "name": "ShadowDepth" } ],
+  "uniforms": [
+    { "name": "FromScreen", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+    { "name": "ToShadow", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+    { "name": "LampPosition", "type": "float", "count": 3, "values": [ 0.0, 0.0, 0.0 ] },
+    { "name": "LampDirection", "type": "float", "count": 3, "values": [ 0.0, 0.0, 1.0 ] },
+    { "name": "Cone", "type": "float", "count": 2, "values": [ 0.97, 0.89 ] },
+    { "name": "Range", "type": "float", "count": 1, "values": [ 32.0 ] },
+    { "name": "Strength", "type": "float", "count": 1, "values": [ 1.0 ] },
+    { "name": "Sight", "type": "float", "count": 1, "values": [ 1000.0 ] },
+    { "name": "ShadowTexel", "type": "float", "count": 1, "values": [ 0.0 ] }
+  ]
+}

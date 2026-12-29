@@ -1,0 +1,113 @@
+plugins {
+    id 'java'
+    id 'net.neoforged.moddev' version '2.0.151'
+    id 'com.gradleup.shadow' version '8.3.6' apply false
+}
+
+version = mod_version
+group = 'com.phonecraft'
+base { archivesName = 'phonecraft-1.21.1' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+// LuaJ runs the Lua apps. Its classes are moved to our own package, so another mod with its own copy cannot clash.
+repositories {
+    mavenCentral()
+    exclusiveContent {
+        forRepository { maven { url 'https://api.modrinth.com/maven' } }
+        filter { includeGroup 'maven.modrinth' }
+    }
+}
+// JLayer reads the MP3 files that players add to the Music app. It gets the same treatment.
+configurations { luaj; jlayer }
+dependencies {
+    luaj 'org.luaj:luaj-jse:3.0.1'
+    jlayer('javazoom:jlayer:1.0.1') { transitive = false }
+}
+def relocatedLuaj = tasks.register('relocatedLuaj', com.github.jengelman.gradle.plugins.shadow.tasks.ShadowJar) {
+    from { project.configurations.luaj.collect { zipTree(it) } }
+    relocate 'org.luaj.vm2', 'com.phonecraft.libs.luaj'
+    // Only the interpreter: nothing that reaches Java classes, files or the system.
+    exclude 'lua*.class', 'JmeLuac*', 'META-INF/**', 'org/luaj/vm2/luajc/**', 'org/luaj/vm2/script/**', 'org/luaj/vm2/ast/**', 'org/luaj/vm2/parser/**',
+            'org/luaj/vm2/server/**', 'org/luaj/vm2/lib/jse/Luajava*', 'org/luaj/vm2/lib/jse/Java*', 'org/luaj/vm2/lib/jse/Coerce*',
+            'org/luaj/vm2/lib/jse/JseIoLib*', 'org/luaj/vm2/lib/jse/JseOsLib*', 'org/luaj/vm2/lib/jse/JseProcess*',
+            'org/luaj/vm2/lib/jse/JsePlatform*', 'org/luaj/vm2/lib/IoLib*', 'org/luaj/vm2/lib/OsLib*', 'org/luaj/vm2/lib/PackageLib*'
+    archiveFileName = 'luaj-relocated.jar'
+    destinationDirectory = layout.buildDirectory.dir('luaj')
+}
+def relocatedJLayer = tasks.register('relocatedJLayer', com.github.jengelman.gradle.plugins.shadow.tasks.ShadowJar) {
+    from { project.configurations.jlayer.collect { zipTree(it) } }
+    relocate 'javazoom.jl', 'com.phonecraft.libs.jlayer'
+    exclude 'META-INF/**', 'javazoom/jl/player/**', 'javazoom/jl/converter/**'
+    archiveFileName = 'jlayer-relocated.jar'
+    destinationDirectory = layout.buildDirectory.dir('jlayer')
+}
+def jlayerClasses = files(relocatedJLayer.flatMap { it.archiveFile }) { builtBy relocatedJLayer }
+dependencies { compileOnly jlayerClasses }
+def luajClasses = files(relocatedLuaj.flatMap { it.archiveFile }) { builtBy relocatedLuaj }
+dependencies { compileOnly luajClasses }
+// The browser app shows web pages with the MCEF mod, for players who have it.
+dependencies { compileOnly 'maven.modrinth:mcef:euXLgkSB' }
+// Calls get along with Simple Voice Chat, for players who have it. Its interface for other mods is part of its jar.
+dependencies { compileOnly 'maven.modrinth:simple-voice-chat:1xbK8gcD' }
+// Screens also work on the moving structures of Sable. Its small library for other mods is inside the mod's jar. We only compile
+// against it, because a second copy in our jar could be one that the player's version of Sable does not accept.
+configurations { sable }
+dependencies { sable 'maven.modrinth:sable:vmXpTRHT' }
+def sableCompanion = tasks.register('sableCompanion', Copy) {
+    from({ zipTree(configurations.sable.singleFile) }) { include 'META-INF/jarjar/sable-companion-*.jar'; rename { 'sable-companion.jar' } }
+    includeEmptyDirs = false
+    eachFile { path = name }
+    into layout.buildDirectory.dir('sable')
+}
+dependencies { compileOnly files(sableCompanion.map { "${it.destinationDir}/sable-companion.jar" }) { builtBy sableCompanion } }
+jar { from({ zipTree(relocatedLuaj.get().archiveFile) }) { exclude 'META-INF/**' }; dependsOn relocatedLuaj }
+jar { from({ zipTree(relocatedJLayer.get().archiveFile) }) { exclude 'META-INF/**' }; dependsOn relocatedJLayer }
+
+// Automated in-game tests. They are loaded by the dev runs but never go into the released jar.
+sourceSets {
+    gametest {
+        compileClasspath += main.output
+        runtimeClasspath += main.output
+    }
+}
+
+neoForge {
+    version = neo_version
+    addModdingDependenciesTo(sourceSets.gametest)
+
+    mods {
+        phonecraft {
+            sourceSet sourceSets.main
+            sourceSet sourceSets.gametest
+        }
+    }
+    runs {
+        configureEach {
+            additionalRuntimeClasspathConfiguration.dependencies.add(project.dependencies.create(luajClasses))
+            additionalRuntimeClasspathConfiguration.dependencies.add(project.dependencies.create(jlayerClasses))
+        }
+        client {
+            client()
+            gameDirectory = file('run/client')
+        }
+        server {
+            server()
+            gameDirectory = file('run/server')
+            programArgument '--nogui'
+        }
+        gameTestServer {
+            type = 'gameTestServer'
+            gameDirectory = file('run/gametest')
+            systemProperty 'neoforge.enabledGameTestNamespaces', 'phonecraft'
+            // Only the game for players has this library, and the tests read songs with it.
+            additionalRuntimeClasspathConfiguration.dependencies.add(project.dependencies.create('org.jcraft:jorbis:0.0.17'))
+        }
+    }
+}
+
+processResources {
+    inputs.property 'version', version
+    filesMatching('META-INF/neoforge.mods.toml') { expand version: project.version }
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

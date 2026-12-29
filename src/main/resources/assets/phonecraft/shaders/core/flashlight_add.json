@@ -1,0 +1,6 @@
+{
+  "vertex": "phonecraft:flashlight_screen",
+  "fragment": "phonecraft:flashlight_add",
+  "samplers": [ { "name": "Light" } ],
+  "uniforms": []
+}

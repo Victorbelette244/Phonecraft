@@ -1,0 +1,6 @@
+{
+  "parent": "phonecraft:item/tablet_base",
+  "textures": {
+    "screen": "phonecraft:item/tablet_screen_ocean"
+  }
+}

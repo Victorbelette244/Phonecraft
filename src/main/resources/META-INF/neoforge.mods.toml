@@ -1,0 +1,31 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "phonecraft"
+version = "${version}"
+logoFile = "icon.png"
+displayName = "PhoneCraft"
+description = "A working smartphone for Minecraft."
+
+[[dependencies.phonecraft]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.phonecraft]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.phonecraft]]
+modId = "mcef"
+type = "optional"
+versionRange = "[2.1.6-1.21.1,)"
+ordering = "AFTER"
+side = "CLIENT"

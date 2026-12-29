@@ -1,0 +1,429 @@
+{
+ "gui_light": "front",
+ "textures": {
+  "body": "phonecraft:item/phone_body",
+  "particle": "phonecraft:item/phone_body",
+  "screen": "phonecraft:item/phone_screen_day"
+ },
+ "elements": [
+  {
+   "from": [
+    4.5,
+    1.5,
+    7
+   ],
+   "to": [
+    11.5,
+    14.5,
+    9
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.0,
+      0.0,
+      8.0,
+      16.0
+     ],
+     "texture": "#body"
+    },
+    "south": {
+     "uv": [
+      12.0,
+      0.0,
+      16.0,
+      8.0
+     ],
+     "texture": "#body"
+    },
+    "east": {
+     "uv": [
+      8.0,
+      0.0,
+      12.0,
+      16.0
+     ],
+     "texture": "#body"
+    },
+    "west": {
+     "uv": [
+      8.0,
+      0.0,
+      12.0,
+      16.0
+     ],
+     "texture": "#body"
+    },
+    "up": {
+     "uv": [
+      8.0,
+      4.0,
+      12.0,
+      8.0
+     ],
+     "texture": "#body",
+     "rotation": 90
+    },
+    "down": {
+     "uv": [
+      8.0,
+      4.0,
+      12.0,
+      8.0
+     ],
+     "texture": "#body",
+     "rotation": 90
+    }
+   }
+  },
+  {
+   "from": [
+    5,
+    1,
+    7
+   ],
+   "to": [
+    11,
+    15,
+    9
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.0,
+      0.0,
+      8.0,
+      16.0
+     ],
+     "texture": "#body"
+    },
+    "south": {
+     "uv": [
+      12.0,
+      0.0,
+      16.0,
+      8.0
+     ],
+     "texture": "#body"
+    },
+    "east": {
+     "uv": [
+      8.0,
+      0.0,
+      12.0,
+      16.0
+     ],
+     "texture": "#body"
+    },
+    "west": {
+     "uv": [
+      8.0,
+      0.0,
+      12.0,
+      16.0
+     ],
+     "texture": "#body"
+    },
+    "up": {
+     "uv": [
+      8.0,
+      4.0,
+      12.0,
+      8.0
+     ],
+     "texture": "#body",
+     "rotation": 90
+    },
+    "down": {
+     "uv": [
+      8.0,
+      4.0,
+      12.0,
+      8.0
+     ],
+     "texture": "#body",
+     "rotation": 90
+    }
+   }
+  },
+  {
+   "from": [
+    5,
+    2,
+    9
+   ],
+   "to": [
+    11,
+    14,
+    9.05
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      0.0,
+      0.0,
+      6.0,
+      12.0
+     ],
+     "texture": "#screen"
+    }
+   }
+  },
+  {
+   "from": [
+    8.5,
+    11.5,
+    6.4
+   ],
+   "to": [
+    11,
+    14,
+    7
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      12.0,
+      8.0,
+      16.0,
+      12.0
+     ],
+     "texture": "#body"
+    },
+    "east": {
+     "uv": [
+      12.0,
+      8.0,
+      13.0,
+      12.0
+     ],
+     "texture": "#body"
+    },
+    "west": {
+     "uv": [
+      12.0,
+      8.0,
+      13.0,
+      12.0
+     ],
+     "texture": "#body"
+    },
+    "up": {
+     "uv": [
+      12.0,
+      8.0,
+      16.0,
+      9.0
+     ],
+     "texture": "#body"
+    },
+    "down": {
+     "uv": [
+      12.0,
+      8.0,
+      16.0,
+      9.0
+     ],
+     "texture": "#body"
+    }
+   }
+  },
+  {
+   "from": [
+    11.5,
+    9,
+    7.5
+   ],
+   "to": [
+    11.8,
+    11.5,
+    8.5
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      8.0,
+      0.0,
+      12.0,
+      16.0
+     ],
+     "texture": "#body"
+    },
+    "south": {
+     "uv": [
+      8.0,
+      0.0,
+      12.0,
+      16.0
+     ],
+     "texture": "#body"
+    },
+    "east": {
+     "uv": [
+      8.0,
+      0.0,
+      12.0,
+      16.0
+     ],
+     "texture": "#body"
+    },
+    "up": {
+     "uv": [
+      8.0,
+      0.0,
+      12.0,
+      16.0
+     ],
+     "texture": "#body"
+    },
+    "down": {
+     "uv": [
+      8.0,
+      0.0,
+      12.0,
+      16.0
+     ],
+     "texture": "#body"
+    }
+   }
+  }
+ ],
+ "display": {
+  "gui": {
+   "rotation": [
+    12,
+    -28,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1.05,
+    1.05,
+    1.05
+   ]
+  },
+  "ground": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    3,
+    0
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  "fixed": {
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  "head": {
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "translation": [
+    0,
+    13,
+    7
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    4,
+    -14,
+    3
+   ],
+   "translation": [
+    -1.5,
+    4.5,
+    -1
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  "firstperson_lefthand": {
+   "rotation": [
+    4,
+    -14,
+    3
+   ],
+   "translation": [
+    -1.5,
+    4.5,
+    -1
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  "thirdperson_righthand": {
+   "rotation": [
+    35.0,
+    0.0,
+    0.0
+   ],
+   "translation": [
+    0.0,
+    2.2,
+    3.0
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  "thirdperson_lefthand": {
+   "rotation": [
+    35.0,
+    0.0,
+    0.0
+   ],
+   "translation": [
+    0.0,
+    2.2,
+    3.0
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  }
+ }
+}

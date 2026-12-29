@@ -1,0 +1,35 @@
+{
+  "parent": "phonecraft:item/tablet_base",
+  "overrides": [
+    {
+      "predicate": {
+        "phonecraft:wallpaper": 1
+      },
+      "model": "phonecraft:item/tablet_sunset"
+    },
+    {
+      "predicate": {
+        "phonecraft:wallpaper": 2
+      },
+      "model": "phonecraft:item/tablet_night"
+    },
+    {
+      "predicate": {
+        "phonecraft:wallpaper": 3
+      },
+      "model": "phonecraft:item/tablet_nether"
+    },
+    {
+      "predicate": {
+        "phonecraft:wallpaper": 4
+      },
+      "model": "phonecraft:item/tablet_end"
+    },
+    {
+      "predicate": {
+        "phonecraft:wallpaper": 5
+      },
+      "model": "phonecraft:item/tablet_ocean"
+    }
+  ]
+}
